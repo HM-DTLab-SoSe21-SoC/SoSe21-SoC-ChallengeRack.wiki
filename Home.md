@@ -203,6 +203,8 @@ a challenge along its lifecycle.
 
 # Flow of a challenge
 
+![Challenge flow chart](https://github.com/HM-DTLab-SoSe21-SoC/SoSe21-SoC-ChallengeRack/blob/main/Flow_of_a_challenge.PNG)
+
 # Challenge Metadata
 
 The following list contains the necessary metadata to manage a challenge
