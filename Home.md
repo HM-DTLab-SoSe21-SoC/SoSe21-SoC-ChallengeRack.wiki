@@ -104,7 +104,7 @@ a challenge along its lifecycle.
 <td></td>
 </tr>
 <tr class="odd">
-<td>7a</td>
+<td><span style="background:#00FF00">7a</span></td>
 <td>High</td>
 <td>As a DTLab coordinator I want to assign a challenge proposal to a challenge taker.</td>
 <td>Challenge status is marked as ‘assigned’, potential co-takers can still express interest to contribute</td>
